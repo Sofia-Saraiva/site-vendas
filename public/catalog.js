@@ -25,9 +25,9 @@ window.CATALOG = {
     {"id":"habitos","group":"outros","title":"Hábitos Atômicos, de James Clear","img":"habitos","price":28,"cond":"Bem conservado"},
     {"id":"anasuy","group":"outros","title":"A gente mira no amor e acerta na solidão, de Ana Suy","img":"anasuy","price":25,"cond":"Bem conservado"},
     {"id":"evelyn","group":"outros","title":"Os sete maridos de Evelyn Hugo, de Taylor Jenkins Reid","img":"evelyn","price":28,"cond":"Bem conservado"},
-    {"id":"crime","group":"outros","title":"Crime e Castigo, de Dostoiévski (L&PM Pocket)","img":"crime","price":15,"cond":"Bem conservado"},
+    {"id":"crime","group":"outros","title":"Crime e Castigo, de Dostoiévski (L&PM Pocket)","img":"crime","price":15,"cond":"Com marcas de uso"},
     {"id":"agatha","group":"outros","title":"E não sobrou nenhum, de Agatha Christie (Globo de Bolso)","img":"agatha","price":10,"cond":"Com marcas de uso"},
-    {"id":"1984","group":"outros","title":"1984, de George Orwell (Penguin Companhia)","img":"1984","price":15,"cond":"Bem conservado"},
+    {"id":"1984","group":"outros","title":"1984, de George Orwell (Penguin Companhia)","img":"1984","price":15,"cond":"Com marcas de uso"},
     {"id":"estranho","group":"outros","title":"Um estranho numa terra estranha, de Robert A. Heinlein (Record)","img":"estranho","price":10,"cond":"Com marcas de uso"},
     {"id":"alma","group":"outros","title":"A alma indomável, de Michael A. Singer (Sextante)","img":"alma","price":20,"cond":"Bem conservado"},
     {"id":"black","group":"outros","title":"Black Stories: Mistério (jogo de cartas)","img":"black","price":35,"cond":"Bem conservado"}
